@@ -147,7 +147,7 @@ footer h2{font-family:var(--body);font-weight:700;font-size:15px;color:var(--pap
       </ul>
     </div>
     <div>
-      <div class="phone"><div class="screen"><img src="images/day.png" alt="위에서 내려다본 폐허 도시. 가운데에 주인공, 주변에 좀비와 생수·통조림·고철이 흩어져 있다" width="480" height="854"></div></div>
+      <div class="phone"><div class="screen"><img src="day.png" alt="위에서 내려다본 폐허 도시. 가운데에 주인공, 주변에 좀비와 생수·통조림·고철이 흩어져 있다" width="480" height="854"></div></div>
       <p class="mock" style="text-align:center">목업 · 게임에 쓰인 그림으로 만든 장면</p>
     </div>
   </div>
@@ -188,7 +188,7 @@ footer h2{font-family:var(--body);font-weight:700;font-size:15px;color:var(--pap
     </div>
     <div>
       <div class="phone"><div class="screen">
-        <img id="st-img" src="images/day.png" alt="낮의 폐허 도시 장면" width="480" height="854">
+        <img id="st-img" src="day.png" alt="낮의 폐허 도시 장면" width="480" height="854">
         <div class="camp" id="st-camp" aria-hidden="true">
           <div class="h">거점 · 3일째 밤</div>
           <div class="row"><span>근접무기</span><span class="lv">Lv 2 → <b>3</b></span></div>
@@ -246,7 +246,7 @@ footer h2{font-family:var(--body);font-weight:700;font-size:15px;color:var(--pap
     <p class="title">오늘 밤을 넘길 수 있을까</p>
     <p class="muted" style="margin-bottom:30px">휴대폰 브라우저에서 바로 열린다. 컴퓨터에서는 창을 세로로 좁히면 편하다.</p>
     <a class="btn" href="https://zombie15.dbwlghks7410.workers.dev" target="_blank" rel="noopener">지금 플레이 →</a>
-    <img class="qr" src="images/qr.png" alt="게임 주소 QR 코드" width="150" height="150">
+    <img class="qr" src="qr.png" alt="게임 주소 QR 코드" width="150" height="150">
     <p class="muted">휴대폰 카메라로 찍으면 바로 열린다</p>
   </div>
 </section>
@@ -276,8 +276,8 @@ footer h2{font-family:var(--body);font-weight:700;font-size:15px;color:var(--pap
 
 <script>
 const scenes=[
-  {time:"0:00 – 1:12",title:"줍는다",text:"통조림, 생수, 고철을 찾아 폐허를 돈다. 줍기 버튼을 2초 누르는 동안 소리가 퍼지고, 가까운 좀비가 고개를 돌린다.",img:"images/day.png",alt:"낮의 폐허 도시 장면"},
-  {time:"1:12 – 2:00",title:"막는다",text:"해가 지면 시야는 손전등 불빛만큼 좁아진다. 무리가 몰려오고, 돌진하는 좀비는 달려들기 전에 예고 표시를 띄운다.",img:"images/night.png",alt:"밤의 도시. 주인공 앞쪽만 손전등 불빛으로 밝다"},
+  {time:"0:00 – 1:12",title:"줍는다",text:"통조림, 생수, 고철을 찾아 폐허를 돈다. 줍기 버튼을 2초 누르는 동안 소리가 퍼지고, 가까운 좀비가 고개를 돌린다.",img:"day.png",alt:"낮의 폐허 도시 장면"},
+  {time:"1:12 – 2:00",title:"막는다",text:"해가 지면 시야는 손전등 불빛만큼 좁아진다. 무리가 몰려오고, 돌진하는 좀비는 달려들기 전에 예고 표시를 띄운다.",img:"night.png",alt:"밤의 도시. 주인공 앞쪽만 손전등 불빛으로 밝다"},
   {time:"하루가 끝나면",title:"고친다",text:"거점으로 돌아와 주운 재료로 무기와 방어구를 강화하고, 상인과 물물교환을 한다. 준비가 끝나면 다음 날로.",img:null,alt:""}
 ];
 const tabs=[...document.querySelectorAll('.steps button')];
